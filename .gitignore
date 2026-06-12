@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# 项目生成的数据和索引
+/data/
+/index/
+file_manifest.json
+chunks_cache.pkl
+*.pkl
+
+# Docker 持久化卷
+postgres_data/
+redis_data/
+model_cache/
+
+# 环境变量和配置
+.env
+*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 日志
+logs/
+*.log
+
+# 模型缓存
+.cache/

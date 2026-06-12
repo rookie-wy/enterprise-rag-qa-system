@@ -1,0 +1,7 @@
+[
+    {
+        "question": "什么是RAG？",
+        "ground_truth_answer": "RAG是检索增强生成...",
+        "ground_truth_contexts": ["相关文本1..."]
+    }
+]
