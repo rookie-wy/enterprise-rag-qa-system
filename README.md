@@ -241,7 +241,3 @@ enterprise-rag-qa-system/
 - 如需企业级定制（国产化适配、高可用集群等），请联系维护者
 
 ---
-
-## 📄 许可证
-
-[MIT License](LICENSE)
